@@ -14,7 +14,8 @@ redirect_from:
   padding: 14px 16px 6px;
   margin: 0 0 1.5em;
   font-size: 0.82em;
-  background: var(--global-code-background-color);
+  background: rgba(128, 128, 128, 0.12);
+  color: inherit;
 }
 .news-card h2 {
   margin: 0 0 10px; padding: 0; border: 0;
@@ -25,6 +26,9 @@ redirect_from:
   -webkit-mask-image: linear-gradient(to bottom, #000 85%, transparent);
           mask-image: linear-gradient(to bottom, #000 85%, transparent);
 }
+.news-scroll { scrollbar-width: thin; scrollbar-color: rgba(128,128,128,0.5) transparent; }
+.news-scroll::-webkit-scrollbar { width: 6px; }
+.news-scroll::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.5); border-radius: 3px; }
 .news-list { list-style: none; margin: 0; padding: 2px 0 18px 6px; }
 .news-list li {
   position: relative; margin: 0; padding: 0 0 14px 18px;
