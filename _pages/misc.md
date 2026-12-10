@@ -24,17 +24,18 @@ Things I've been into lately that are (generally) not so related to robots.
 <ul class="misc-list">
 <li><span class="misc-title">Diablo II: Resurrected</span><span class="misc-meta">PC</span></li>
 <li><span class="misc-title">Black Mesa</span><span class="misc-meta">PC</span></li>
-<li><span class="misc-title">Esoteric Ebb</span><span class="misc-meta">PC</span></li>
-<li><span class="misc-title">Pokémon Legends: Arceus</span><span class="misc-meta">Nintendo Switch</span></li>
-<li><span class="misc-title">Hades II</span><span class="misc-meta">PC</span><span class="misc-now">Now playing</span></li>
+<li><span class="misc-title">Warhammer 40,000: Space Marine 2</span><span class="misc-meta">PC</span></li>
+<li><span class="misc-title">Warhammer Survivors</span><span class="misc-meta">PC</span><span class="misc-now">Now playing</span></li>
+<li><span class="misc-title">Warhammer 40,000: Rogue Trader</span><span class="misc-meta">PC</span><span class="misc-now">Now playing</span></li>
 </ul>
 
 ## Albums
 
 <ul class="misc-list">
 <li><span class="misc-title">Half Blood (BloodLuxe)</span><span class="misc-meta">slayr</span></li>
-<li><span class="misc-title">Sulfur Surfer</span><span class="misc-meta">Bladee</span></li>
+<li><span class="misc-title">Sulfur Surfer 3Dlux</span><span class="misc-meta">Bladee</span></li>
 <li><span class="misc-title">An Undying Love for a Burning World</span><span class="misc-meta">Neurosis</span></li>
 <li><span class="misc-title">Zelda's Lofi Collection</span><span class="misc-meta">Jokabi</span></li>
 <li><span class="misc-title">Oxygène</span><span class="misc-meta">Jean-Michel Jarre</span></li>
+<li><span class="misc-title">Baldur's Gate 3 (Original Soundtrack)</span><span class="misc-meta">Borislav Slavov</span></li>
 </ul>
